@@ -1,5 +1,5 @@
 # epi2x2
-# epi2x2
+
 
 Herramienta dual en **R** y **Stata** para calcular indicadores de rendimiento diagnóstico y medidas de asociación en tablas de contingencia de $2 \times 2$ a partir de cuatro recuentos enteros (`VP`, `FP`, `FN`, `VN`)[cite: 6, 7].
 
