@@ -1,3 +1,5 @@
+program define epi2x2, rclass
+
 *--- Valores de ejemplo (sustituir por los datos reales) ---
 scalar nivel = 0.95
 scalar VP = 11
