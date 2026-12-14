@@ -2,7 +2,7 @@ Package: epi2x2
 Type: Package
 Title: Indicadores de Rendimiento Diagnostico y Asociacion (Tabla 2x2)
 Version: 1.0.0
-Authors@R: person("Grupo 3", role = c("aut", "cre"), email = "grupo3@example.com")
+Authors@R: person("Grupo 3", role = c("aut", "cre"), email = "blancabelinand@ucm.es")
 Description: Calcula sensibilidad, especificidad, valor predictivo positivo (VPP)
     y valor predictivo negativo (VPN) con intervalos de confianza de Wilson;
     razones de verosimilitud (LR+ y LR-) con intervalos de confianza de Katz;
