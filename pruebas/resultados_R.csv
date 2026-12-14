@@ -1,0 +1,153 @@
+"escenario","indicador","estimador","ic_inf","ic_sup"
+"E01_caso_comun","Sensibilidad",0.8462,0.5777,0.9567
+"E01_caso_comun","Especificidad",0.8963,0.8586,0.9249
+"E01_caso_comun","VPP",0.2444,0.1424,0.3867
+"E01_caso_comun","VPN",0.9932,0.9757,0.9981
+"E01_caso_comun","LR+",8.1629,5.5063,12.1011
+"E01_caso_comun","LR-",0.1716,0.0479,0.6145
+"E01_caso_comun","OR diagnostico",47.5588,10.1155,223.6026
+"E01_caso_comun","Indice de Youden (J)",0.7425,NA,NA
+"E02_perfecta","Sensibilidad",1,0.9287,1
+"E02_perfecta","Especificidad",1,0.9287,1
+"E02_perfecta","VPP",1,0.9287,1
+"E02_perfecta","VPN",1,0.9287,1
+"E02_perfecta","LR+",NA,NA,NA
+"E02_perfecta","LR-",0,NA,NA
+"E02_perfecta","OR diagnostico",NA,NA,NA
+"E02_perfecta","Indice de Youden (J)",1,NA,NA
+"E03_vp_cero","Sensibilidad",0,0,0.4345
+"E03_vp_cero","Especificidad",0.6667,0.4878,0.8077
+"E03_vp_cero","VPP",0,0,0.2775
+"E03_vp_cero","VPN",0.8,0.6087,0.9114
+"E03_vp_cero","LR+",0,NA,NA
+"E03_vp_cero","LR-",1.5,1.1647,1.9319
+"E03_vp_cero","OR diagnostico",0,NA,NA
+"E03_vp_cero","Indice de Youden (J)",-0.3333,NA,NA
+"E04_fp_cero","Sensibilidad",0.75,0.5313,0.8881
+"E04_fp_cero","Especificidad",1,0.8865,1
+"E04_fp_cero","VPP",1,0.7961,1
+"E04_fp_cero","VPN",0.8571,0.7062,0.9374
+"E04_fp_cero","LR+",NA,NA,NA
+"E04_fp_cero","LR-",0.25,0.117,0.5341
+"E04_fp_cero","OR diagnostico",NA,NA,NA
+"E04_fp_cero","Indice de Youden (J)",0.75,NA,NA
+"E05_fn_cero","Sensibilidad",1,0.7961,1
+"E05_fn_cero","Especificidad",0.8571,0.7062,0.9374
+"E05_fn_cero","VPP",0.75,0.5313,0.8881
+"E05_fn_cero","VPN",1,0.8865,1
+"E05_fn_cero","LR+",7,3.1093,15.759
+"E05_fn_cero","LR-",0,NA,NA
+"E05_fn_cero","OR diagnostico",NA,NA,NA
+"E05_fn_cero","Indice de Youden (J)",0.8571,NA,NA
+"E06_vn_cero","Sensibilidad",0.75,0.5313,0.8881
+"E06_vn_cero","Especificidad",0,0,0.4345
+"E06_vn_cero","VPP",0.75,0.5313,0.8881
+"E06_vn_cero","VPN",0,0,0.4345
+"E06_vn_cero","LR+",0.75,0.5823,0.9659
+"E06_vn_cero","LR-",NA,NA,NA
+"E06_vn_cero","OR diagnostico",0,NA,NA
+"E06_vn_cero","Indice de Youden (J)",-0.25,NA,NA
+"E07_sin_enfermos","Sensibilidad",NA,NA,NA
+"E07_sin_enfermos","Especificidad",0.6667,0.4878,0.8077
+"E07_sin_enfermos","VPP",0,0,0.2775
+"E07_sin_enfermos","VPN",1,0.8389,1
+"E07_sin_enfermos","LR+",NA,NA,NA
+"E07_sin_enfermos","LR-",NA,NA,NA
+"E07_sin_enfermos","OR diagnostico",NA,NA,NA
+"E07_sin_enfermos","Indice de Youden (J)",NA,NA,NA
+"E08_sin_sanos","Sensibilidad",0.6667,0.4171,0.8482
+"E08_sin_sanos","Especificidad",NA,NA,NA
+"E08_sin_sanos","VPP",1,0.7225,1
+"E08_sin_sanos","VPN",0,0,0.4345
+"E08_sin_sanos","LR+",NA,NA,NA
+"E08_sin_sanos","LR-",NA,NA,NA
+"E08_sin_sanos","OR diagnostico",NA,NA,NA
+"E08_sin_sanos","Indice de Youden (J)",NA,NA,NA
+"E09_sin_positivos","Sensibilidad",0,0,0.4345
+"E09_sin_positivos","Especificidad",1,0.8389,1
+"E09_sin_positivos","VPP",NA,NA,NA
+"E09_sin_positivos","VPN",0.8,0.6087,0.9114
+"E09_sin_positivos","LR+",NA,NA,NA
+"E09_sin_positivos","LR-",1,1,1
+"E09_sin_positivos","OR diagnostico",NA,NA,NA
+"E09_sin_positivos","Indice de Youden (J)",0,NA,NA
+"E10_sin_negativos","Sensibilidad",1,0.7225,1
+"E10_sin_negativos","Especificidad",0,0,0.4345
+"E10_sin_negativos","VPP",0.6667,0.4171,0.8482
+"E10_sin_negativos","VPN",NA,NA,NA
+"E10_sin_negativos","LR+",1,1,1
+"E10_sin_negativos","LR-",NA,NA,NA
+"E10_sin_negativos","OR diagnostico",NA,NA,NA
+"E10_sin_negativos","Indice de Youden (J)",0,NA,NA
+"E11_una_celda","Sensibilidad",1,0.5655,1
+"E11_una_celda","Especificidad",NA,NA,NA
+"E11_una_celda","VPP",1,0.5655,1
+"E11_una_celda","VPN",NA,NA,NA
+"E11_una_celda","LR+",NA,NA,NA
+"E11_una_celda","LR-",NA,NA,NA
+"E11_una_celda","OR diagnostico",NA,NA,NA
+"E11_una_celda","Indice de Youden (J)",NA,NA,NA
+"E12_haldane_perfecta","Sensibilidad",1,0.9287,1
+"E12_haldane_perfecta","Especificidad",1,0.9287,1
+"E12_haldane_perfecta","VPP",1,0.9287,1
+"E12_haldane_perfecta","VPN",1,0.9287,1
+"E12_haldane_perfecta","LR+",101,6.4032,1593.1088
+"E12_haldane_perfecta","LR-",0.0099,6e-04,0.1562
+"E12_haldane_perfecta","OR diagnostico",10201,198.533,524146.6494
+"E12_haldane_perfecta","Indice de Youden (J)",1,NA,NA
+"E13_haldane_vp_cero","Sensibilidad",0,0,0.4345
+"E13_haldane_vp_cero","Especificidad",0.6667,0.4878,0.8077
+"E13_haldane_vp_cero","VPP",0,0,0.2775
+"E13_haldane_vp_cero","VPN",0.8,0.6087,0.9114
+"E13_haldane_vp_cero","LR+",0.246,0.0166,3.6572
+"E13_haldane_vp_cero","LR-",1.3862,0.978,1.9648
+"E13_haldane_vp_cero","OR diagnostico",0.1775,0.0089,3.5263
+"E13_haldane_vp_cero","Indice de Youden (J)",-0.3333,NA,NA
+"E14_haldane_sin_ceros","Sensibilidad",0.8462,0.5777,0.9567
+"E14_haldane_sin_ceros","Especificidad",0.8963,0.8586,0.9249
+"E14_haldane_sin_ceros","VPP",0.2444,0.1424,0.3867
+"E14_haldane_sin_ceros","VPN",0.9932,0.9757,0.9981
+"E14_haldane_sin_ceros","LR+",8.1629,5.5063,12.1011
+"E14_haldane_sin_ceros","LR-",0.1716,0.0479,0.6145
+"E14_haldane_sin_ceros","OR diagnostico",47.5588,10.1155,223.6026
+"E14_haldane_sin_ceros","Indice de Youden (J)",0.7425,NA,NA
+"E15_nivel_90","Sensibilidad",0.8462,0.6253,0.9477
+"E15_nivel_90","Especificidad",0.8963,0.8653,0.9209
+"E15_nivel_90","VPP",0.2444,0.1556,0.3623
+"E15_nivel_90","VPN",0.9932,0.9798,0.9978
+"E15_nivel_90","LR+",8.1629,5.8661,11.3589
+"E15_nivel_90","LR-",0.1716,0.0589,0.5006
+"E15_nivel_90","OR diagnostico",47.5588,12.9737,174.3402
+"E15_nivel_90","Indice de Youden (J)",0.7425,NA,NA
+"E16_nivel_99","Sensibilidad",0.8462,0.489,0.9693
+"E16_nivel_99","Especificidad",0.8963,0.8448,0.9321
+"E16_nivel_99","VPP",0.2444,0.1198,0.4348
+"E16_nivel_99","VPN",0.9932,0.9662,0.9987
+"E16_nivel_99","LR+",8.1629,4.8656,13.6947
+"E16_nivel_99","LR-",0.1716,0.0321,0.9174
+"E16_nivel_99","OR diagnostico",47.5588,6.2194,363.6735
+"E16_nivel_99","Indice de Youden (J)",0.7425,NA,NA
+"E17_conteos_grandes","Sensibilidad",0.8333,0.8324,0.8343
+"E17_conteos_grandes","Especificidad",0.8182,0.8175,0.8189
+"E17_conteos_grandes","VPP",0.7143,0.7132,0.7153
+"E17_conteos_grandes","VPN",0.9,0.8994,0.9006
+"E17_conteos_grandes","LR+",4.5833,4.5645,4.6023
+"E17_conteos_grandes","LR-",0.2037,0.2025,0.2049
+"E17_conteos_grandes","OR diagnostico",22.5,22.3131,22.6885
+"E17_conteos_grandes","Indice de Youden (J)",0.6515,NA,NA
+"E18_conteos_minimos","Sensibilidad",0.5,0.0945,0.9055
+"E18_conteos_minimos","Especificidad",0.5,0.0945,0.9055
+"E18_conteos_minimos","VPP",0.5,0.0945,0.9055
+"E18_conteos_minimos","VPN",0.5,0.0945,0.9055
+"E18_conteos_minimos","LR+",1,0.1409,7.0991
+"E18_conteos_minimos","LR-",1,0.1409,7.0991
+"E18_conteos_minimos","OR diagnostico",1,0.0198,50.3968
+"E18_conteos_minimos","Indice de Youden (J)",0,NA,NA
+"E19_notacion_cientifica","Sensibilidad",0.995,0.9884,0.9979
+"E19_notacion_cientifica","Especificidad",0.5,0.2366,0.7634
+"E19_notacion_cientifica","VPP",0.995,0.9884,0.9979
+"E19_notacion_cientifica","VPN",0.5,0.2366,0.7634
+"E19_notacion_cientifica","LR+",1.99,1.0707,3.6987
+"E19_notacion_cientifica","LR-",0.01,0.0034,0.0291
+"E19_notacion_cientifica","OR diagnostico",200,43.7666,913.9388
+"E19_notacion_cientifica","Indice de Youden (J)",0.495,NA,NA
