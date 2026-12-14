@@ -1,0 +1,11 @@
+v 3
+d Herramienta epidemiologica dual (R + Stata)
+d Indicadores diagnosticos a partir de una tabla de contingencia 2x2
+d
+d Practica II - Software para la Gestion de Bases de Datos (Temas 9 y 10)
+d Repositorio: https://github.com/maripr05-cloud/epi2x2.git
+d
+d Instalacion:  net install epi2x2, from(direccion) replace
+d Ayuda:        help epi2x2
+d
+p epi2x2 Sensibilidad, especificidad, VPP, VPN, LR+, LR-, OR diagnostico y Youden con IC

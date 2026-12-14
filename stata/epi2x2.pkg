@@ -1,0 +1,41 @@
+v 3
+d epi2x2. Indicadores de rendimiento diagnostico a partir de una tabla 2x2
+d
+d {bf:epi2x2} calcula, a partir de los cuatro recuentos de una tabla de
+d contingencia 2x2 (VP, FP, FN, VN):
+d
+d   - sensibilidad y especificidad (IC de Wilson)
+d   - valor predictivo positivo y negativo (IC de Wilson)
+d   - razones de verosimilitud LR+ y LR- (IC de Katz)
+d   - odds ratio diagnostico (IC de Woolf)
+d   - indice de Youden
+d
+d Valida los argumentos (errores controlados), trata los casos limite
+d (denominadores cero, celdas vacias, correccion opcional de
+d Haldane-Anscombe) y deja los resultados en r() para usarlos en otros
+d comandos o scripts. Es el gemelo del paquete de R {bf:epi2x2}: ambos
+d usan los mismos procedimientos y coinciden hasta el cuarto decimal.
+d
+d After installation, type {bf:help epi2x2}.
+d Ejemplos de uso (ficheros auxiliares): type {bf:net get epi2x2}
+d
+d KW: diagnostic accuracy
+d KW: sensitivity
+d KW: specificity
+d KW: predictive values
+d KW: likelihood ratio
+d KW: diagnostic odds ratio
+d KW: Youden index
+d KW: 2x2 table
+d KW: epidemiology
+d
+d Requires: Stata version 14
+d
+d Distribution-Date: 20261212
+d
+d Author: Julia Hernández, Blanca Belinchón
+d Support: email blabelin@ucm.es
+d Repository: https://github.com/maripr05-cloud/epi2x2.git
+d
+f epi2x2.ado
+f epi2x2.sthlp
