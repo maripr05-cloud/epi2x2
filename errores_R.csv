@@ -1,0 +1,7 @@
+"escenario","mensaje"
+"Negativo (VP = -5)","No se admiten recuentos negativos: VP = -5"
+"Decimal (VP = 10.5)","VP debe ser un recuento entero: 10.5"
+"Valor ausente (NA)","VP debe ser un unico numero finito (no texto, NA ni Inf)."
+"Infinito (Inf)","FN debe ser un unico numero finito (no texto, NA ni Inf)."
+"Texto ('50')","VN debe ser un unico numero finito (no texto, NA ni Inf)."
+"Tabla vacia","La tabla esta vacia (suma = 0)."

@@ -1,0 +1,73 @@
+"escenario","indicador","estimador","ic_inf","ic_sup"
+"Caso clinico comun","Sensibilidad",0.8462,0.5777,0.9567
+"Caso clinico comun","Especificidad",0.8963,0.8586,0.9249
+"Caso clinico comun","VPP",0.2444,0.1424,0.3867
+"Caso clinico comun","VPN",0.9932,0.9757,0.9981
+"Caso clinico comun","LR+",8.1629,NA,NA
+"Caso clinico comun","LR-",0.1716,NA,NA
+"Caso clinico comun","OR diagnostico",47.5588,10.1155,223.6026
+"Caso clinico comun","Youden (J)",0.7425,NA,NA
+"Prueba equilibrada","Sensibilidad",0.8889,0.8074,0.9385
+"Prueba equilibrada","Especificidad",0.8182,0.7358,0.8791
+"Prueba equilibrada","VPP",0.8,0.7112,0.8666
+"Prueba equilibrada","VPN",0.9,0.8256,0.9448
+"Prueba equilibrada","LR+",4.8889,NA,NA
+"Prueba equilibrada","LR-",0.1358,NA,NA
+"Prueba equilibrada","OR diagnostico",36,15.9087,81.4648
+"Prueba equilibrada","Youden (J)",0.7071,NA,NA
+"FP = 0","Sensibilidad",0.8333,0.6644,0.9266
+"FP = 0","Especificidad",1,0.948,1
+"FP = 0","VPP",1,0.8668,1
+"FP = 0","VPN",0.9333,0.8532,0.9712
+"FP = 0","LR+",NA,NA,NA
+"FP = 0","LR-",0.1667,NA,NA
+"FP = 0","OR diagnostico",NA,NA,NA
+"FP = 0","Youden (J)",0.8333,NA,NA
+"FN = 0","Sensibilidad",1,0.8389,1
+"FN = 0","Especificidad",0.9375,0.8619,0.973
+"FN = 0","VPP",0.8,0.6087,0.9114
+"FN = 0","VPN",1,0.9513,1
+"FN = 0","LR+",16,NA,NA
+"FN = 0","LR-",0,NA,NA
+"FN = 0","OR diagnostico",NA,NA,NA
+"FN = 0","Youden (J)",0.9375,NA,NA
+"VP = 0","Sensibilidad",0,0,0.4345
+"VP = 0","Especificidad",0.8947,0.817,0.9418
+"VP = 0","VPP",0,0,0.2775
+"VP = 0","VPN",0.9444,0.8765,0.976
+"VP = 0","LR+",0,NA,NA
+"VP = 0","LR-",1.1176,NA,NA
+"VP = 0","OR diagnostico",0,NA,NA
+"VP = 0","Youden (J)",-0.1053,NA,NA
+"Sin enfermos","Sensibilidad",NA,NA,NA
+"Sin enfermos","Especificidad",0.9,0.8256,0.9448
+"Sin enfermos","VPP",0,0,0.2775
+"Sin enfermos","VPN",1,0.9591,1
+"Sin enfermos","LR+",NA,NA,NA
+"Sin enfermos","LR-",NA,NA,NA
+"Sin enfermos","OR diagnostico",NA,NA,NA
+"Sin enfermos","Youden (J)",NA,NA,NA
+"Sin sanos","Sensibilidad",0.6667,0.4171,0.8482
+"Sin sanos","Especificidad",NA,NA,NA
+"Sin sanos","VPP",1,0.7225,1
+"Sin sanos","VPN",0,0,0.4345
+"Sin sanos","LR+",NA,NA,NA
+"Sin sanos","LR-",NA,NA,NA
+"Sin sanos","OR diagnostico",NA,NA,NA
+"Sin sanos","Youden (J)",NA,NA,NA
+"Sin positivos","Sensibilidad",0,0,0.4345
+"Sin positivos","Especificidad",1,0.9611,1
+"Sin positivos","VPP",NA,NA,NA
+"Sin positivos","VPN",0.95,0.8882,0.9785
+"Sin positivos","LR+",NA,NA,NA
+"Sin positivos","LR-",1,NA,NA
+"Sin positivos","OR diagnostico",NA,NA,NA
+"Sin positivos","Youden (J)",0,NA,NA
+"Sin negativos","Sensibilidad",1,0.5655,1
+"Sin negativos","Especificidad",0,0,0.0389
+"Sin negativos","VPP",0.05,0.0215,0.1118
+"Sin negativos","VPN",NA,NA,NA
+"Sin negativos","LR+",1,NA,NA
+"Sin negativos","LR-",NA,NA,NA
+"Sin negativos","OR diagnostico",NA,NA,NA
+"Sin negativos","Youden (J)",0,NA,NA
